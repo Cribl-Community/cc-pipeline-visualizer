@@ -144,6 +144,7 @@ Open an issue in [Cribl-Community/cc-pipeline-visualizer](https://github.com/Cri
 
 ## Release notes
 
+- **1.5.3**: a round app logo, matching 360 Workbench and the Sample Sanitizer.
 - **1.5.2**: the app has its own logo in Cribl.
 - **1.5.1**: Save asks first and warns when the pipeline changed in Cribl since you opened it. Each tab has its own scratch pipeline, removed when the tab closes (abandoned ones are swept after a day). A pipeline id from a link is validated. The sample cache is per worker group and pack. Two unused sample-metadata permissions are dropped. Security reports go through GitHub's private reporting. The README covers intended users, deployments and security. A staging release no longer moves the `latest` tag that Git installs pull, and each release is also pushed to a `release` branch so a Git-installed app can upgrade.
 - **1.4.9**: README covers support, data and storage, and limitations.
